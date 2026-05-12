@@ -1,0 +1,12 @@
+{
+  "software engineer fresher": {"min_lpa": 3, "max_lpa": 12},
+  "java developer fresher": {"min_lpa": 3, "max_lpa": 10},
+  "python developer fresher": {"min_lpa": 3, "max_lpa": 10},
+  "data analyst fresher": {"min_lpa": 3, "max_lpa": 9},
+  "machine learning intern": {"min_lpa": 1, "max_lpa": 6},
+  "frontend developer fresher": {"min_lpa": 3, "max_lpa": 10},
+  "backend developer fresher": {"min_lpa": 3, "max_lpa": 10},
+  "cybersecurity analyst fresher": {"min_lpa": 4, "max_lpa": 11},
+  "digital marketing intern": {"min_lpa": 1, "max_lpa": 4},
+  "business analyst fresher": {"min_lpa": 4, "max_lpa": 10}
+}

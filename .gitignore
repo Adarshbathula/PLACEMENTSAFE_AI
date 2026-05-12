@@ -1,0 +1,11 @@
+.env
+*.pyc
+__pycache__/
+.venv/
+node_modules/
+frontend/dist/
+ml-service/artifacts/
+backend/.env
+ml-service/.env
+frontend/.env
+.DS_Store

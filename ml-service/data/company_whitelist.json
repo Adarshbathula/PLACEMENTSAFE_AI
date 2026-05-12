@@ -1,0 +1,12 @@
+{
+  "amazon": ["amazon.jobs", "amazon.com"],
+  "infosys": ["infosys.com"],
+  "google": ["google.com", "careers.google.com"],
+  "microsoft": ["microsoft.com", "careers.microsoft.com"],
+  "tcs": ["tcs.com"],
+  "accenture": ["accenture.com"],
+  "wipro": ["wipro.com"],
+  "deloitte": ["deloitte.com"],
+  "cognizant": ["cognizant.com"],
+  "flipkart": ["flipkartcareers.com", "flipkart.com"]
+}

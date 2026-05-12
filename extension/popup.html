@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PlacementSafe AI</title>
+    <style>
+      body { font-family: Arial, sans-serif; width: 340px; padding: 16px; background:#020617; color:#fff; }
+      textarea, input { width:100%; margin-top:8px; background:#0f172a; color:#fff; border:1px solid rgba(255,255,255,.1); border-radius:12px; padding:12px; box-sizing:border-box; }
+      button { width:100%; margin-top:12px; padding:12px; border:none; border-radius:12px; background:#0ea5e9; color:#fff; font-weight:700; cursor:pointer; }
+      .card { margin-top:12px; border:1px solid rgba(255,255,255,.1); border-radius:16px; padding:12px; background:#0f172a; }
+      .small { color:#94a3b8; font-size:12px; }
+    </style>
+  </head>
+  <body>
+    <h2>PlacementSafe AI</h2>
+    <div class="small">Analyze the current page URL or pasted context for scam signals.</div>
+    <input id="backendUrl" placeholder="Backend URL e.g. http://localhost:8000/api/v1" />
+    <input id="token" placeholder="JWT token from app login" />
+    <textarea id="context" rows="5" placeholder="Optional context from the page"></textarea>
+    <button id="scanBtn">Scan Current Tab URL</button>
+    <div id="result" class="card">Result will appear here.</div>
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "job": {
+    "job_title": "Software Engineer Intern",
+    "company_name": "Amazon",
+    "job_description": "We are hiring interns for backend systems. No registration fee. Interview via official careers portal.",
+    "salary_offered": "6 LPA stipend equivalent",
+    "employment_type": "Internship",
+    "work_mode": "Remote",
+    "company_website_url": "https://www.amazon.jobs",
+    "hr_email_id": "recruiting@amazon.com",
+    "contact_number": "+91 9999999999",
+    "platform_source": "LinkedIn",
+    "experience_level": "Fresher"
+  },
+  "message": {
+    "message": "Congratulations! Pay ₹1500 registration fee today for Infosys interview slot. Limited seats. Reply urgently.",
+    "source": "WhatsApp"
+  },
+  "email": {
+    "sender_email": "infosyscareer@gmail.com",
+    "subject": "Immediate Offer Letter",
+    "email_body": "Dear candidate, pay training fee immediately to confirm your job. Interview skipped."
+  }
+}
